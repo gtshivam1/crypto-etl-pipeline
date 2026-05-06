@@ -17,6 +17,7 @@ An end-to-end ETL pipeline that extracts live cryptocurrency data from the CoinG
 - **dotenv** — Secure API key management
 
 ## 📁 Project Structure
+```
 etl_project/
 ├── extract.py       # Fetches data from CoinGecko API
 ├── transform.py     # Cleans and structures raw data
@@ -24,6 +25,7 @@ etl_project/
 ├── pipeline.py      # Runs the full ETL pipeline
 ├── requirements.txt # Project dependencies
 └── .env             # API keys (not included)
+```
 
 ## ⚙️ Setup Instructions
 
